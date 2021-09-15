@@ -1,4 +1,4 @@
-**# Corporate websıte Informatıon**
+# **Corporate websıte Informatıon**
 Content information of the standard, gold and premium packages we offer to our valued customers;
 Domain hosting fees are not included in our project offers.
 Taxation in wages varies according to the taxation of the country in which you are making project proposals.
