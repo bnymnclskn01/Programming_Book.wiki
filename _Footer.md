@@ -1,1 +1,1 @@
-**© 2021 Tüm Hakları Influencer Ajans Tarafından Saklıdır.**
+**© 2021 All Rights Reserved by 360MEKA.**
